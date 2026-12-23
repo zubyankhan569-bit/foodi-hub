@@ -1,0 +1,550 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fffefa;
+    color: #20231f;
+    line-height: 1.6;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* HEADER */
+
+.header {
+    min-height: 85px;
+    padding: 15px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fffefa;
+    border-bottom: 1px solid #e8e6de;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #526b50;
+}
+
+.logo span {
+    color: #777;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #555;
+    font-size: 14px;
+}
+
+nav a:hover,
+nav a.active {
+    color: #526b50;
+    font-weight: bold;
+}
+
+.order-btn {
+    background: #20231f;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 30px;
+    font-size: 13px;
+}
+
+/* BUTTONS */
+
+.main-btn {
+    display: inline-block;
+    background: #526b50;
+    color: white;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.main-btn:hover {
+    background: #354c35;
+}
+
+.second-btn {
+    color: #526b50;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+/* HOME HERO */
+
+.hero {
+    min-height: 570px;
+    background: #f7f5ef;
+    padding: 65px 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.hero-content {
+    max-width: 520px;
+}
+
+.tagline {
+    color: #526b50;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    line-height: 1.1;
+    margin-bottom: 22px;
+}
+
+.hero h1 span,
+.page-title h1 span,
+.about-content h2 span,
+.section-heading h2 span {
+    color: #526b50;
+    font-style: italic;
+}
+
+.description {
+    color: #777;
+    font-size: 15px;
+    max-width: 420px;
+    margin-bottom: 28px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.hero-note {
+    margin-top: 45px;
+}
+
+.hero-note p {
+    font-size: 12px;
+    color: #777;
+}
+
+.hero-image {
+    width: 48%;
+    height: 430px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 48% 48% 5px 5px;
+}
+
+/* FEATURES */
+
+.features {
+    display: flex;
+    justify-content: space-around;
+    padding: 28px 8%;
+    border-bottom: 1px solid #eee;
+}
+
+.features h3 {
+    color: #526b50;
+    font-size: 15px;
+}
+
+.features p {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* POPULAR FOOD */
+
+.popular {
+    padding: 75px 9%;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-size: 42px;
+}
+
+.food-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.food-card {
+    background: #f7f5ef;
+    padding-bottom: 20px;
+    overflow: hidden;
+}
+
+.food-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.food-card h3 {
+    font-size: 19px;
+    margin: 15px 15px 5px;
+}
+
+.food-card p {
+    color: #777;
+    font-size: 12px;
+    margin: 0 15px;
+}
+
+.food-card h4 {
+    color: #526b50;
+    margin: 12px 15px;
+}
+
+/* BANNER */
+
+.banner {
+    background: #526b50;
+    color: white;
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.banner p {
+    color: #d9e3b2;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.banner h2 {
+    font-size: 45px;
+    margin: 12px 0 25px;
+}
+
+.banner-btn {
+    display: inline-block;
+    background: #d9e3b2;
+    color: #20231f;
+    padding: 13px 25px;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+/* PAGE TITLES */
+
+.page-title {
+    text-align: center;
+    background: #f7f5ef;
+    padding: 65px 20px;
+}
+
+.page-title h1 {
+    font-size: 55px;
+}
+
+.page-title p:last-child {
+    color: #777;
+    font-size: 14px;
+}
+
+/* MENU */
+
+.menu-section {
+    padding: 60px 8%;
+}
+
+.menu-section > h2 {
+    margin-bottom: 30px;
+}
+
+.add-btn {
+    background: #526b50;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin: 5px 15px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.add-btn:hover {
+    background: #354c35;
+}
+
+.cart-box {
+    margin-top: 50px;
+    padding: 30px;
+    background: #f7f5ef;
+}
+
+.cart-box h2 {
+    margin-bottom: 15px;
+}
+
+.cart-box h3 {
+    margin: 20px 0;
+}
+
+.cart-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+/* ABOUT */
+
+.about-section {
+    padding: 70px 9%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.about-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 45% 45% 5px 5px;
+}
+
+.about-content h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.about-content p:not(.tagline) {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.about-content .main-btn {
+    margin-top: 15px;
+}
+
+.values {
+    padding: 45px 9% 75px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.values div {
+    background: #f7f5ef;
+    padding: 30px;
+    text-align: center;
+}
+
+.values h2 {
+    color: #526b50;
+    font-size: 30px;
+}
+
+.values h3 {
+    margin: 10px 0;
+}
+
+.values p {
+    color: #777;
+    font-size: 13px;
+}
+
+/* CONTACT */
+
+.contact-section {
+    padding: 65px 9%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+}
+
+.contact-info h2,
+.contact-form h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.contact-info > p {
+    color: #777;
+    font-size: 14px;
+}
+
+.contact-item {
+    margin-top: 25px;
+}
+
+.contact-item h3 {
+    color: #526b50;
+    font-size: 15px;
+}
+
+.contact-item p {
+    color: #777;
+    font-size: 13px;
+}
+
+.contact-form {
+    background: #f7f5ef;
+    padding: 30px;
+}
+
+.contact-form label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    margin-top: 7px;
+    font-family: Arial, sans-serif;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    margin-top: 20px;
+}
+
+#form-status {
+    color: #526b50;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    background: #20231f;
+    color: white;
+    padding: 35px 15px;
+}
+
+footer h2 {
+    letter-spacing: 2px;
+    font-size: 20px;
+}
+
+footer p {
+    color: #ccc;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .header {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        flex-direction: column;
+        padding: 45px 7%;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero-image {
+        width: 100%;
+        height: 300px;
+    }
+
+    .food-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-section,
+    .contact-section {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .values {
+        grid-template-columns: 1fr;
+    }
+
+    .features {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .food-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .section-heading h2 {
+        font-size: 34px;
+    }
+
+    .page-title h1 {
+        font-size: 42px;
+    }
+
+    .contact-form {
+        padding: 20px;
+    }
+}
